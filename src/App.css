@@ -1,0 +1,102 @@
+.page {
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #e5e7eb;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logoRow {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.heroBox {
+  margin: 20px auto;
+}
+
+.heroImg {
+  width: 160px;
+  opacity: 0.9;
+}
+
+.counterBtn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: #111a2e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+  margin-bottom: 12px;
+}
+
+/* INPUT */
+.input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0b1220;
+  color: white;
+}
+
+/* BUTTONS */
+.btnRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+button.danger {
+  background: #ef4444;
+}
+
+/* OUTPUT BOX */
+.output {
+  margin-top: 10px;
+  padding: 10px;
+  background: #0b1220;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  min-height: 40px;
+  word-break: break-word;
+}
